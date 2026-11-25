@@ -1,0 +1,11 @@
+- add
+- restore
+	- -s
+	- --staged
+- commit
+	- -m
+	- --amend
+- revert
+- reset
+- log
+- 
