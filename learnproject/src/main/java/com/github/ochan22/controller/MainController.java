@@ -1,0 +1,85 @@
+package com.github.ochan22.controller;
+
+import com.github.ochan22.model.WordList;
+
+import javafx.fxml.FXML;
+import javafx.scene.control.Button;
+import javafx.scene.control.Label;
+import javafx.scene.control.TextField;
+
+public class MainController {
+    @FXML
+    private Label questionLabel;
+
+    @FXML
+    private TextField answerField;
+
+    @FXML
+    private Button answerButton;
+
+    @FXML
+    private Label resultLabel;
+
+    @FXML
+    private Label collectLabel;
+
+    @FXML
+    private Label totalResultLabel;
+
+    @FXML
+    private Button addQuestionButton;
+
+    WindowManeger windowManeger;
+
+    String nowCollect;
+
+    public MainController(WindowManeger windowManeger) {
+        this.windowManeger = windowManeger;
+    }
+
+    @FXML
+    private void initialize() {
+        makeQuestion();
+
+        answerButton.setOnAction(_ -> {
+            checkAnswer();
+        });
+        answerField.setOnAction(_ -> {
+            checkAnswer();
+        });
+
+        addQuestionButton.setOnAction(_ -> {
+            windowManeger.openScene("addWord.fxml");
+        });
+
+    }
+
+    // 出題
+    private void makeQuestion() {
+        var words = WordList.getWords();
+        if (words == null || words.size() <= 0) {
+            questionLabel.setText("-");
+            return;
+        }
+        int QIndex = (int) (Math.random() * words.size());
+        var word = words.get(QIndex);
+        questionLabel.setText(word.english());
+        nowCollect = word.japanese();
+    }
+
+    // 解答確認
+    private void checkAnswer() {
+        String answer = answerField.getText();
+        if (answer.isEmpty())
+            return;
+        if (answer.equals(nowCollect)) {
+            resultLabel.setText("o");
+        } else {
+            resultLabel.setText("x");
+        }
+        System.out.println(answer + " : " + nowCollect);
+        collectLabel.setText(nowCollect);
+        answerField.clear();
+        makeQuestion();
+    }
+}

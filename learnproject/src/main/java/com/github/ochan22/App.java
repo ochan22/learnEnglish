@@ -2,24 +2,18 @@ package com.github.ochan22;
 
 import java.io.IOException;
 
+import com.github.ochan22.controller.WindowManeger;
+
 import javafx.application.Application;
-import javafx.fxml.FXMLLoader;
-import javafx.scene.Scene;
 import javafx.stage.Stage;
 
 public class App extends Application {
 
     @Override
     public void start(Stage stage) throws IOException {
-        var loader = new FXMLLoader(getClass().getResource("main.fxml"));
-        loader.setController(new MainController());
 
-        var scene = new Scene(loader.load());
-        scene.getStylesheets().add(getClass().getResource("style.css").toExternalForm());
-
-        stage.setScene(scene);
-        stage.setTitle("MyApp");
-        stage.show();
+        var windowManeger = new WindowManeger(stage);
+        windowManeger.openScene("main.fxml");
     }
 
 }
