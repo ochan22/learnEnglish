@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="zgZlLlhDyFpkp9GQXnPo" name="ページ-1">
-        <mxGraphModel dx="1312" dy="1020" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+        <mxGraphModel dx="1621" dy="714" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -25,16 +25,16 @@
                 <mxCell id="0hCeM4nyGx23VmB3Oby--5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="振り返り" vertex="1">
                     <mxGeometry height="60" width="120" x="720" y="140" as="geometry"/>
                 </mxCell>
-                <mxCell id="0hCeM4nyGx23VmB3Oby--6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-size: 16px;&quot;&gt;☐&lt;/span&gt;英単語と日本語訳の組を入力する" vertex="1">
+                <mxCell id="0hCeM4nyGx23VmB3Oby--6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-size: 16px;&quot;&gt;✅&lt;/span&gt;英単語と日本語訳の組を入力する" vertex="1">
                     <mxGeometry height="60" width="120" x="160" y="300" as="geometry"/>
                 </mxCell>
-                <mxCell id="0hCeM4nyGx23VmB3Oby--7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="日本語訳を答える" vertex="1">
+                <mxCell id="0hCeM4nyGx23VmB3Oby--7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-size: 16px;&quot;&gt;✅&lt;/span&gt;日本語訳を答える" vertex="1">
                     <mxGeometry height="60" width="120" x="440" y="300" as="geometry"/>
                 </mxCell>
                 <mxCell id="0hCeM4nyGx23VmB3Oby--8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="英単語を答える" vertex="1">
                     <mxGeometry height="60" width="120" x="440" y="380" as="geometry"/>
                 </mxCell>
-                <mxCell id="0hCeM4nyGx23VmB3Oby--9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="解答の正誤を見る" vertex="1">
+                <mxCell id="0hCeM4nyGx23VmB3Oby--9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-size: 16px;&quot;&gt;☐&lt;/span&gt;解答の正誤を見る" vertex="1">
                     <mxGeometry height="60" width="120" x="720" y="300" as="geometry"/>
                 </mxCell>
                 <mxCell id="0hCeM4nyGx23VmB3Oby--10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="正答を見る" vertex="1">
@@ -65,16 +65,16 @@
                     <mxGeometry height="60" width="120" x="20" y="380" as="geometry"/>
                 </mxCell>
                 <mxCell id="0hCeM4nyGx23VmB3Oby--17" parent="1" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="出題設定" vertex="1">
-                    <mxGeometry height="60" width="120" x="20" y="460" as="geometry"/>
+                    <mxGeometry height="60" width="120" x="20" y="540" as="geometry"/>
                 </mxCell>
                 <mxCell id="0hCeM4nyGx23VmB3Oby--18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="単語のジャンルを登録する" vertex="1">
-                    <mxGeometry height="60" width="120" x="160" y="460" as="geometry"/>
+                    <mxGeometry height="60" width="120" x="160" y="540" as="geometry"/>
                 </mxCell>
                 <mxCell id="0hCeM4nyGx23VmB3Oby--20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="問題のジャンルを選ぶ" vertex="1">
-                    <mxGeometry height="60" width="120" x="440" y="460" as="geometry"/>
+                    <mxGeometry height="60" width="120" x="440" y="540" as="geometry"/>
                 </mxCell>
                 <mxCell id="hFA1hOuSf07GkO0cxfNQ-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="過去に間違えた問題に答える" vertex="1">
-                    <mxGeometry height="60" width="120" x="580" y="460" as="geometry"/>
+                    <mxGeometry height="60" width="120" x="580" y="540" as="geometry"/>
                 </mxCell>
                 <mxCell id="hFA1hOuSf07GkO0cxfNQ-4" parent="1" style="whiteSpace=wrap;html=1;" value="学習者" vertex="1">
                     <mxGeometry height="30" width="60" x="160" y="90" as="geometry"/>
@@ -86,13 +86,13 @@
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="hFA1hOuSf07GkO0cxfNQ-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="ファイルから問題を取得する" vertex="1">
-                    <mxGeometry height="60" width="120" x="160" y="540" as="geometry"/>
+                    <mxGeometry height="60" width="120" x="160" y="460" as="geometry"/>
                 </mxCell>
                 <mxCell id="hFA1hOuSf07GkO0cxfNQ-7" parent="1" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="ファイル保存" vertex="1">
-                    <mxGeometry height="60" width="120" x="20" y="540" as="geometry"/>
+                    <mxGeometry height="60" width="120" x="20" y="460" as="geometry"/>
                 </mxCell>
                 <mxCell id="hFA1hOuSf07GkO0cxfNQ-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="問題のリストファイルを出力する" vertex="1">
-                    <mxGeometry height="60" width="120" x="300" y="540" as="geometry"/>
+                    <mxGeometry height="60" width="120" x="300" y="460" as="geometry"/>
                 </mxCell>
                 <mxCell id="-q8dLML0QD08Pi5RBEGe-1" parent="1" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="スマホ対応" vertex="1">
                     <mxGeometry height="60" width="120" x="20" y="620" as="geometry"/>
