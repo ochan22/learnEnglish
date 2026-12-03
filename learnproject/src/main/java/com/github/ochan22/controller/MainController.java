@@ -62,6 +62,13 @@ public class MainController {
             checkAnswer();
         });
 
+        toJapaneseRadio.setOnAction(_ -> {
+            makeQuestion();
+        });
+        toEnglishRadio.setOnAction(_ -> {
+            makeQuestion();
+        });
+
         addQuestionButton.setOnAction(_ -> {
             windowManeger.openScene("addWord.fxml");
         });
@@ -72,15 +79,30 @@ public class MainController {
     private void makeQuestion() {
         wordList = WordList.getWordList();
 
+        // ランダムなワードを取得
         if (wordList == null || wordList.size() <= 0) {
             questionLabel.setText("-");
             return;
         }
         int QIndex = (int) (Math.random() * wordList.size());
-        var word = wordList.get(QIndex);
+        Word word = wordList.get(QIndex);
 
-        questionLabel.setText(word.english());
-        nowCollect = word.japanese();
+        String jaWord = word.japanese();
+        String enWord = word.english();
+        String question = "-";
+        String collect = "-";
+
+        //言語設定ごとに問題と正解を設定
+        if (toJapaneseRadio.selectedProperty().getValue() == true) {
+            question = enWord;
+            collect = jaWord;
+        } else if (toEnglishRadio.selectedProperty().get() == true) {
+            question = jaWord;
+            collect = enWord;
+        }
+
+        questionLabel.setText(question);
+        nowCollect = collect;
 
         System.out.println("問題:" + word.english() + ", 正解:" + word.japanese());// log
     }
