@@ -82,7 +82,6 @@ public class MainController {
         questionLabel.setText(word.english());
         nowCollect = word.japanese();
 
-        totalQuestionCnt++;
         System.out.println("問題:" + word.english() + ", 正解:" + word.japanese());// log
     }
 
@@ -98,6 +97,7 @@ public class MainController {
         } else {
             resultLabel.setText("x");
         }
+        totalQuestionCnt++;
 
         collectLabel.setText(nowCollect);
         answerField.clear();
