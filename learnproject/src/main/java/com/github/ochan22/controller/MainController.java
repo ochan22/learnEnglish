@@ -32,6 +32,8 @@ public class MainController {
     private WindowManeger windowManeger;
 
     private String nowCollect;
+    private int totalQuestionCnt;
+    private int totalCollectCnt;
 
     public MainController(WindowManeger windowManeger) {
         this.windowManeger = windowManeger;
@@ -57,14 +59,18 @@ public class MainController {
     // 出題
     private void makeQuestion() {
         var words = WordList.getWords();
+
         if (words == null || words.size() <= 0) {
             questionLabel.setText("-");
             return;
         }
         int QIndex = (int) (Math.random() * words.size());
         var word = words.get(QIndex);
+
         questionLabel.setText(word.english());
         nowCollect = word.japanese();
+
+        totalQuestionCnt++;
         System.out.println("問題:" + word.english() + ", 正解:" + word.japanese());// log
     }
 
@@ -76,12 +82,22 @@ public class MainController {
             return;
         if (answer.equals(nowCollect)) {
             resultLabel.setText("o");
+            totalCollectCnt++;
         } else {
             resultLabel.setText("x");
         }
+
         collectLabel.setText(nowCollect);
         answerField.clear();
+
         System.out.println("正解:" + nowCollect + ", 解答:" + answer);// log
+        updateTotalResult();
         makeQuestion();
+    }
+
+    // 累計結果の更新
+    private void updateTotalResult() {
+        String totalResultText = "正解数 " + totalCollectCnt + "/" + totalQuestionCnt;
+        totalResultLabel.setText(totalResultText);
     }
 }
