@@ -1,5 +1,8 @@
 package com.github.ochan22.controller;
 
+import java.util.ArrayList;
+
+import com.github.ochan22.model.Word;
 import com.github.ochan22.model.WordList;
 
 import javafx.fxml.FXML;
@@ -37,6 +40,7 @@ public class MainController {
     private RadioButton toEnglishRadio;
 
     private WindowManeger windowManeger;
+    private ArrayList<Word> wordList;
 
     private String nowCollect;
     private int totalQuestionCnt;
@@ -49,6 +53,7 @@ public class MainController {
     @FXML
     private void initialize() {
         makeQuestion();
+        wordList = WordList.getWords();
 
         answerButton.setOnAction(_ -> {
             checkAnswer();
@@ -65,14 +70,14 @@ public class MainController {
 
     // 出題
     private void makeQuestion() {
-        var words = WordList.getWords();
+        wordList = WordList.getWords();
 
-        if (words == null || words.size() <= 0) {
+        if (wordList == null || wordList.size() <= 0) {
             questionLabel.setText("-");
             return;
         }
-        int QIndex = (int) (Math.random() * words.size());
-        var word = words.get(QIndex);
+        int QIndex = (int) (Math.random() * wordList.size());
+        var word = wordList.get(QIndex);
 
         questionLabel.setText(word.english());
         nowCollect = word.japanese();
