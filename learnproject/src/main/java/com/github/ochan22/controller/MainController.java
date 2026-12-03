@@ -65,11 +65,13 @@ public class MainController {
         var word = words.get(QIndex);
         questionLabel.setText(word.english());
         nowCollect = word.japanese();
+        System.out.println("問題:" + word.english() + ", 正解:" + word.japanese());// log
     }
 
     // 解答確認
     private void checkAnswer() {
         String answer = answerField.getText();
+
         if (answer.isEmpty())
             return;
         if (answer.equals(nowCollect)) {
@@ -77,9 +79,9 @@ public class MainController {
         } else {
             resultLabel.setText("x");
         }
-        System.out.println(answer + " : " + nowCollect);
         collectLabel.setText(nowCollect);
         answerField.clear();
+        System.out.println("正解:" + nowCollect + ", 解答:" + answer);// log
         makeQuestion();
     }
 }

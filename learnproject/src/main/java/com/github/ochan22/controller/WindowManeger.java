@@ -12,6 +12,7 @@ public class WindowManeger {
     }
 
     public void openScene(String fxmlFileName) {
+        System.out.println(fxmlFileName + "へ画面遷移");// log
         try {
             var loader = new FXMLLoader(getClass().getResource(fxmlFileName));
             loader.setControllerFactory(type -> {
