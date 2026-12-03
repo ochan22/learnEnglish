@@ -34,8 +34,8 @@ public class AddWordController {
             if (en.isEmpty() || ja.isEmpty())
                 return;
             WordList.addWord(en, ja);
-            englishField.clear();;
-            japaneseField.clear();;
+            englishField.clear();
+            japaneseField.clear();
 
         });
 
