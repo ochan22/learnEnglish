@@ -53,7 +53,7 @@ public class MainController {
     @FXML
     private void initialize() {
         makeQuestion();
-        wordList = WordList.getWords();
+        wordList = WordList.getWordList();
 
         answerButton.setOnAction(_ -> {
             checkAnswer();
@@ -70,7 +70,7 @@ public class MainController {
 
     // 出題
     private void makeQuestion() {
-        wordList = WordList.getWords();
+        wordList = WordList.getWordList();
 
         if (wordList == null || wordList.size() <= 0) {
             questionLabel.setText("-");
