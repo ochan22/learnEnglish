@@ -29,9 +29,9 @@ public class MainController {
     @FXML
     private Button addQuestionButton;
 
-    WindowManeger windowManeger;
+    private WindowManeger windowManeger;
 
-    String nowCollect;
+    private String nowCollect;
 
     public MainController(WindowManeger windowManeger) {
         this.windowManeger = windowManeger;
