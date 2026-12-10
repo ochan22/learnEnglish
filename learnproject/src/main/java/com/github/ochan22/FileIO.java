@@ -3,6 +3,8 @@ package com.github.ochan22;
 import java.io.FileReader;
 import java.io.FileWriter;
 import java.io.Reader;
+import java.nio.file.Files;
+import java.nio.file.Path;
 
 import org.apache.commons.csv.CSVFormat;
 import org.apache.commons.csv.CSVParser;
@@ -31,6 +33,7 @@ public class FileIO {
 
     public static void readWordListFile() {
         // ファイルの読み込み
+        fileCheck();
         try (Reader data = new FileReader(PATH)) {
             CSVParser parser = format.parse(data);
 
@@ -45,4 +48,11 @@ public class FileIO {
             e.printStackTrace();
         }
     }
+
+    private static void fileCheck() {
+        if (Files.notExists(Path.of(PATH))) {
+            writeWord(new Word("english", "japanese"));
+        }
+    }
+
 }
