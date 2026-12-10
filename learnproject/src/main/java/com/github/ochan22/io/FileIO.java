@@ -1,4 +1,4 @@
-package com.github.ochan22;
+package com.github.ochan22.io;
 
 import java.io.FileReader;
 import java.io.FileWriter;

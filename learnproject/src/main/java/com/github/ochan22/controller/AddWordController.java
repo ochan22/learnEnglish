@@ -1,6 +1,6 @@
 package com.github.ochan22.controller;
 
-import com.github.ochan22.FileIO;
+import com.github.ochan22.io.FileIO;
 import com.github.ochan22.model.Word;
 import com.github.ochan22.model.WordList;
 
