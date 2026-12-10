@@ -1,38 +1,45 @@
 package com.github.ochan22;
 
 import java.io.FileReader;
+import java.io.FileWriter;
 import java.io.Reader;
 
 import org.apache.commons.csv.CSVFormat;
 import org.apache.commons.csv.CSVParser;
+import org.apache.commons.csv.CSVPrinter;
 import org.apache.commons.csv.CSVRecord;
 
 import com.github.ochan22.model.Word;
 import com.github.ochan22.model.WordList;
 
 public class FileIO {
-    private final CSVFormat format = CSVFormat.DEFAULT.builder()
+    private static final String PATH = "addedWordList.csv";
+
+    private static final CSVFormat format = CSVFormat.DEFAULT.builder()
             .setHeader()
             .setSkipHeaderRecord(true)
             .build();
 
-    private final String PATH = "addedWordList.csv";
-
-    public void write() {
-
+    public static void writeWord(Word word) {
+        try (CSVPrinter printer = new CSVPrinter(new FileWriter(PATH, true), format)) {
+            printer.printRecord(word.english(), word.japanese());
+            System.out.println("[FileIO]write word: " + word);// log
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
     }
 
-    public void readWordListFile() {
+    public static void readWordListFile() {
         // ファイルの読み込み
         try (Reader data = new FileReader(PATH)) {
             CSVParser parser = format.parse(data);
 
             // データの追加
             for (CSVRecord record : parser) {
-                System.out.println("[FileIO]record: " + record);// log
-                String en = record.get("英語");
-                String jp = record.get("日本語");
+                String en = record.get("english");
+                String jp = record.get("japanese");
                 WordList.addWord(new Word(en, jp));
+                System.out.println("[FileIO]input record: " + record);// log
             }
         } catch (Exception e) {
             e.printStackTrace();

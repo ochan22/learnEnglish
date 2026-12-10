@@ -1,5 +1,7 @@
 package com.github.ochan22.controller;
 
+import com.github.ochan22.FileIO;
+import com.github.ochan22.model.Word;
 import com.github.ochan22.model.WordList;
 
 import javafx.fxml.FXML;
@@ -33,7 +35,9 @@ public class AddWordController {
             String ja = japaneseField.getText();
             if (en.isEmpty() || ja.isEmpty())
                 return;
-            WordList.addWord(en, ja);
+            Word word = new Word(en, ja);
+            WordList.addWord(word);
+            FileIO.writeWord(word);
             System.out.println("単語追加 英語:" + en + ", 日本語:" + ja);//log
             englishField.clear();
             japaneseField.clear();
