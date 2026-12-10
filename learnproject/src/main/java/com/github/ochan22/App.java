@@ -11,7 +11,7 @@ public class App extends Application {
 
     @Override
     public void start(Stage stage) throws IOException {
-
+        new FileIO().readWordListFile();
         var windowManeger = new WindowManeger(stage);
         windowManeger.openScene("main.fxml");
     }
