@@ -1,0 +1,3 @@
+- restore
+- -s
+- --staged
